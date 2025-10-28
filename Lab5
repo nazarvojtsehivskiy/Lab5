@@ -1,0 +1,55 @@
+# --- Імпорт 10 бібліотек ---
+import math
+import random
+import datetime
+import os
+import sys
+import json
+import requests
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+
+# --- Використання 5 бібліотек у блоках try ---
+
+# 1️ math
+try:
+    print("Квадратний корінь з 25 =", math.sqrt(25))
+except Exception as e:
+    print("Помилка в math:", e)
+
+
+# 2️ random
+try:
+    numbers = [random.randint(1, 100) for _ in range(5)]
+    print("Випадкові числа:", numbers)
+except Exception as e:
+    print("Помилка в random:", e)
+
+
+# 3️ datetime
+try:
+    now = datetime.datetime.now()
+    print("Поточна дата і час:", now.strftime("%Y-%m-%d %H:%M:%S"))
+except Exception as e:
+    print("Помилка в datetime:", e)
+
+
+# 4️ numpy
+try:
+    arr = np.array([1, 2, 3, 4, 5])
+    print("Середнє значення масиву =", np.mean(arr))
+except Exception as e:
+    print("Помилка в numpy:", e)
+
+
+# 5️ matplotlib
+try:
+    plt.plot([1, 2, 3, 4], [1, 4, 9, 16])
+    plt.title("Простий графік")
+    plt.xlabel("X")
+    plt.ylabel("Y")
+    plt.show()
+except Exception as e:
+    print("Помилка в matplotlib:", e)
